@@ -1,0 +1,24 @@
+# MATLAB / Simulink generated artifacts
+**/slprj/
+**/*.slxc
+**/*.asv
+**/*.autosave
+**/*.m~
+
+# Build and temporary outputs
+**/*.log
+**/*.tmp
+
+# Archives and local packages
+*.zip
+
+# Large model/checkpoint files (track with Git LFS if needed)
+**/*.mat
+
+# Notebook checkpoints
+**/.ipynb_checkpoints/
+
+# Task definition source documents
+docs/task-definition/
+
+
